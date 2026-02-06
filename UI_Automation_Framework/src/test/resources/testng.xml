@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="EcommerceUISuite" parallel="tests" thread-count="2">
+
+    <!-- Now every TestNG run will also produce an Extent HTML report under reports/ExtentReport_timestamp.html -->
+
+    <listeners>
+        <listener class-name="com.laxman.uiautomation.tests.TestListener"/>
+    </listeners>
+
+    <parameter name="browser" value="chrome"/>
+
+    <test name="LoginTests">
+        <classes>
+            <class name="com.laxman.uiautomation.tests.LoginTests"/>
+        </classes>
+    </test>
+
+    <test name="SmokeSuite">
+        <classes>
+            <class name="com.laxman.uiautomation.tests.SmokeSuite"/>
+        </classes>
+    </test>
+
+</suite>
